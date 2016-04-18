@@ -1,8 +1,7 @@
 The idea for doing **fast** docker-based Ceph development is illustrated in the 
 following diagram:
 
-
-
+![](https://raw.githubusercontent.com/ivotron/docker-cephdev/master/.figures/docker-based-build.png)
 
 In short, there is a _builder_ image that has a very specific dev env, takes a 
 folder that is bind-mounted from the host that contains Ceph, compiles Ceph and 
