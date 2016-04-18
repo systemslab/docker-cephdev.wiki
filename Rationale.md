@@ -26,7 +26,7 @@ compiling the version of Ceph that works with `blkin`.
 
 Lastly, strictly speaking, we don't need a builder image in order to generate 
 the custom `ceph-daemon` image. The dependencies for generating the `install/` 
-folder could be on a person's local machine. *BUT*, and this is important in the 
+folder could be on a person's local machine. **BUT**, and this is important in the 
 context of Popper, it is preferable to define builder images since that makes 
 the end-to-end workflow entirely reproducible since we know exactly what we used 
 to generate all the binaries.
