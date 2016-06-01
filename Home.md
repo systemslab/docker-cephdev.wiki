@@ -1,7 +1,7 @@
 docker-cephdev
 ==============
 
-These Docker images compile our Ceph projects and produce Docker daemon images. These Docker daemon images contain all the binaries for running each of the Ceph daemons (e.g., MON, MDS, OSD, etc.). This framework is meant to accommodate Ceph developers -- so making changes and re-building Ceph should be easy.
+These Docker images generate new Docker images with customized versions of Ceph. These "Docker daemon images" contain all the binaries for running each of the Ceph daemons (e.g., MON, MDS, OSD, etc.). This framework is meant to accommodate Ceph developers -- so making changes and re-building Ceph should be easy.
 
 Table of Contents:
 * [Quickstart](https://github.com/ivotron/docker-cephdev/wiki/Quickstart): you want to get started **RIGHT NOW!!!!!**
