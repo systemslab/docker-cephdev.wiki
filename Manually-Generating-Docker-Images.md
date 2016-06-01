@@ -1,4 +1,4 @@
-# Generating Docker Images
+# Manually Generating Docker Images
 
 The [`build_daemon_image`](./generate_daemon) script generates a 
 deployable docker image by taking an installation folder and adding its 
