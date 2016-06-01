@@ -1,3 +1,14 @@
+Rationale
+=========
+
+We want to layer the binaries for our Ceph projects (e.g., customized Ceph, Mantle, 
+and ZLog) on top of the official Ceph daemon image. The idea is that each node in 
+a cluster will pull the same Docker daemon image and start up as a MON, MDS, or OSD. 
+This orchestration would be done with [ceph-ansible](https://github.com/ceph/ceph-ansible). 
+For a more detailed description of how the Docker daemon image should be used, see the 
+official Docker daemon image repository, [ceph/docker-ceph](https://github.com/ceph/ceph-docker/tree/master/ceph-releases/jewel/ubuntu/16.04/daemon).
+
+# Developing Ceph with Docker Images
 The idea for doing **fast** docker-based Ceph development is illustrated in the 
 following diagram:
 
@@ -30,4 +41,3 @@ folder could be on a person's local machine. **BUT**, and this is important in t
 context of Popper, it is preferable to define builder images since that makes 
 the end-to-end workflow entirely reproducible since we know exactly what we used 
 to generate all the binaries.
-
