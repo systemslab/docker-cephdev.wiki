@@ -114,10 +114,4 @@ Assuming you are in the `ceph` directory created above:
 For a description of these commands and for directions on making changes to the
 source code and recompiling, please see the Ceph section above.
 
-# References
-
-The [`scripts`](scripts) folder contains convenience bash scripts (inspired by
-the [`autobuild-ceph`](https://github.com/ceph/autobuild-ceph) repo) to ceph in
-multiple ways.
-
 EOF
