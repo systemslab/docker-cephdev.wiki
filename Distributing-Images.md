@@ -44,19 +44,19 @@ An in-house Docker image registry is faster than Dockerhub but it's much harder 
 2. Tag the image:
 
     ```bash
-    docker tag mantle:latest <REGISTRY IP>:5000/michaelsevilla/mantle:jewel
+    docker tag mantle:latest $REGISTRY_IP:5000/michaelsevilla/mantle:jewel
     ```
 
 3. Push your image to the registry:
 
     ```bash
-    docker push <REGISTRY IP>:5000/michaelsevilla/mantle:jewel
+    docker push $REGISTRY_IP:5000/michaelsevilla/mantle:jewel
     ```
 
 4. Check out your image sitting in the registry:
 
     ```bash
-    $ curl -X GET http://<REGISTRY IP>:5000/v2/_catalog | python -m json.tool
+    $ curl -X GET http://$REGISTRY_IP:5000/v2/_catalog | python -m json.tool
     {
         "repositories": [
             "michaelsevilla/mantle"
@@ -67,5 +67,5 @@ An in-house Docker image registry is faster than Dockerhub but it's much harder 
 3. On all nodes, add this to the end of /etc/default/docker:
 
     ```vim
-    DOCKER_OPTS=--insecure-registry=<REGISTRY IP>:5000
+    DOCKER_OPTS=--insecure-registry=$REGISTRY_IP:5000
     ```
