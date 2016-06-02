@@ -1,6 +1,3 @@
-Quickstart
-==========
-
 These directions will compile and build a Docker daemon image for Ceph, Mantle, or ZLog.
 
 # Ceph
