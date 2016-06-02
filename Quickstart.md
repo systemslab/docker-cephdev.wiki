@@ -1,7 +1,7 @@
 Quickstart
 ==========
 
-These directions will compile and build a Docker daemon image for Ceph, Mantle, or ZLog.
+These directions will compile and build a Docker daemon image for Ceph, Mantle, or ZLog. Once you've built your code into a Docker image, you'll want to distribute it to all nodes in your cluster -- a tutorial for distributing images is [here](https://github.com/systemslab/docker-cephdev/wiki/Distributing-Images).
 
 ## Ceph
 
@@ -113,5 +113,3 @@ Assuming you are in the `ceph` directory created above:
 
 For a description of these commands and for directions on making changes to the
 source code and recompiling, please see the Ceph section above.
-
-EOF
