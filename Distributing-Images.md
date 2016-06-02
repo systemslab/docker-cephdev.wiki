@@ -26,12 +26,6 @@ Dockerhub is public and adheres to the Popper Convention.
    docker push michaelsevilla/mantle:jewel
    ```
 
-4. On all your nodes, pull the new image:
-
-   ```bash
-   ansible all -a "docker pull michaelseville/mantle:jewel"
-   ```
-
 ## Using an Internal Registry
 
 An in-house Docker image registry is faster than Dockerhub but it's much harder to Popperize.
@@ -74,11 +68,4 @@ An in-house Docker image registry is faster than Dockerhub but it's much harder 
 
     ```vim
     DOCKER_OPTS=--insecure-registry=<REGISTRY IP>:5000
-    ```
-
-
-5. On all nodes, pull the new image:
-
-    ```bash
-    ansible all -a "docker pull <REGISTRY IP>:5000/michaelsevilla/mantle:jewel"
     ```
