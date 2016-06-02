@@ -6,4 +6,4 @@ These Docker images generate new Docker images with customized versions of Ceph.
 Table of Contents:
 * [Quickstart](https://github.com/ivotron/docker-cephdev/wiki/Quickstart): you want to get started **RIGHT NOW!!!!!**
 * [Rationale](https://github.com/ivotron/docker-cephdev/wiki/Rationale): how to layer binaries on top of the official Docker daemon image.
-* [Generating Docker Images](https://github.com/ivotron/docker-cephdev/wiki/Manually-Generating-Docker-Images): you want to build Docker images by hand.
+* [Architecture](https://github.com/ivotron/docker-cephdev/wiki/Architecture): you want to build Docker images by hand.
