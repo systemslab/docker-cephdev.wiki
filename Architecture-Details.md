@@ -1,4 +1,8 @@
-# Generating Docker Images
+# Architecture Details
+
+The [`scripts`](scripts) folder contains convenience bash scripts (inspired by
+the [`autobuild-ceph`](https://github.com/ceph/autobuild-ceph) repo) to ceph in
+multiple ways.
 
 The [`build_daemon_image`](./generate_daemon) script generates a 
 deployable docker image by taking an installation folder and adding its 
@@ -34,3 +38,5 @@ the `ceph-demo` image to test locally.
 # Example
 
 **TODO**: show an example of how to create a new custom docker image
+
+EOF
