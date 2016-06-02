@@ -3,7 +3,7 @@ Quickstart
 
 These directions will compile and build a Docker daemon image for Ceph, Mantle, or ZLog.
 
-# Ceph
+## Ceph
 
 1. Customize the Docker run command:
 
@@ -35,7 +35,7 @@ above, we use all available cores.
 By default, the Ceph source code is saved in the `ceph` directory created in
 Step 2. 
 
-## Modify Source Code and Rebuild
+### Modify Source Code and Rebuild
 
 Assuming you are in the `ceph` directory created above:
 
@@ -76,7 +76,7 @@ Assuming you are in the `ceph` directory created above:
    CUSTOMIZED ceph version v10.2.1-39-g954af78 (954af787526a77b923fe85ed1282ba98277738e4)
    ```
 
-# Mantle
+## Mantle
 
 1. Customize the Docker run command:
 
