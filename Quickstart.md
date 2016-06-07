@@ -21,7 +21,7 @@ These directions will compile and build a Docker daemon image for Ceph, Mantle, 
       -e SHA1_OR_REF="remotes/origin/jewel" \
       -e RECONFIGURE="true" \
       -e BUILD_THREADS=`grep processor /proc/cpuinfo | wc -l` \
-      systemslab/builder-ceph:jewel \
+      cephbuilder/ceph:jewel \
       build-cmake
     ```
 
@@ -66,7 +66,7 @@ Assuming you are in the `ceph` directory created above:
 3. Recompile Ceph and build a new image:
 
     ```bash
-    dmake systemslab/builder-ceph:jewel build-cmake
+    dmake cephbuilder/ceph:jewel build-cmake
     ```
 
 4. Verify that the new image got built:
@@ -94,14 +94,14 @@ Assuming you are in the `ceph` directory created above:
       -e SHA1_OR_REF="remotes/origin/cls-lua-mantle-jewel" \
       -e RECONFIGURE="true" \
       -e BUILD_THREADS=`grep proc /proc/cpuinfo | wc -l` \
-      systemslab/builder-mantle:jewel \
+      cephbuilder/mantle:jewel \
       build-make
     ```
 
 3. Make some changes to the source code, then recompile and build a new image:
 
     ```bash
-    dmake systemslab/builder-mantle:jewel build-make
+    dmake cephbuilder/mantle:jewel build-make
     ```
 
 4. Verify that the new image got built:
