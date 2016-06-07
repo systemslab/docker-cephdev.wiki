@@ -8,13 +8,13 @@ These images must be built **in this order**, otherwise you will build images wi
 1. Build the base builder image:
 
 ```bash
-docker build -t systemslab/builder-ceph:jewel builder-base
+docker build -t cephbuilder/ceph:jewel builder-base
 ```
 
 2. Build the builder for your specific Ceph system:
 
 ```bash
-docker build -t systemslab/builder-mantle:jewel builder-mantle
+docker build -t cephbuilder/mantle:jewel builder-mantle
 ```
 
 After the images are built, you can start using them -- so checkout the [Quickstart](https://github.com/systemslab/docker-cephdev/wiki/Quickstart).
