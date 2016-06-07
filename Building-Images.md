@@ -3,6 +3,8 @@ Building Images
 
 This guide helps you create your own builder images. Recall, these images create Ceph Docker daemon images -- you can't run spawn Ceph daemons and run them on your cluster with these images.
 
+These images must be built ** in this order **, otherwise you will build images with the wrong base installs.
+
 1. Build the base builder image:
 
 ```bash
