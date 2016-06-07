@@ -6,13 +6,11 @@ This guide helps you create your own builder images. Recall, these images create
 1. Build the base builder image:
 
 ```bash
-cd builder-base
-docker build -t systemslab/builder-ceph:jewel .
+docker build -t systemslab/builder-ceph:jewel builder-base
 ```
 
 2. Build the builder for your specific Ceph system:
 
 ```bash
-cd ../builder-mantle
-docker build -t systemslab/builder-mantle:jewel .
+docker build -t systemslab/builder-mantle:jewel builder-mantle
 ```
