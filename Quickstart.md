@@ -22,7 +22,7 @@ These directions will compile and build a Docker daemon image for Ceph, Mantle, 
       -e RECONFIGURE="true" \
       -e BUILD_THREADS=`grep processor /proc/cpuinfo | wc -l` \
       systemslab/builder-ceph:jewel \
-      build-cmake generate_daemon_image
+      build-cmake
     ```
 
 This tells the builder to pull the source code from '`GIT_URL`', checkout
