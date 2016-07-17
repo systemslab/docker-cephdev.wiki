@@ -3,6 +3,13 @@ Quickstart
 
 These directions will compile and build a Docker daemon image for Ceph, Mantle, or ZLog. Once you've built your code into a Docker image, you'll want to distribute it to all nodes in your cluster -- a tutorial for distributing images is [here](https://github.com/systemslab/docker-cephdev/wiki/Distributing-Images).
 
+Before you start, pull in the Docker image you want to layer your changes onto and change name so our Docker containers know where to find it:
+
+```bash
+docker pull ceph/daemon:tag-build-master-jewel-ubuntu-14.04
+docker tag ceph/daemon:tag-build-master-jewel-ubuntu-14.04 ceph/daemon:jewel
+```
+
 ## Ceph
 
 1. Customize the Docker run command:
