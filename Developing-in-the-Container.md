@@ -6,8 +6,10 @@ Use this guide if you want to continually re-compile Ceph.
 
     ```
     docker run -d -it \
+      --name ceph-dev \
       -v `pwd`/mantle:/ceph\
       cephbuilder/ceph:jewel /bin/bash
+    docker exec -it ceph /bin/bash
     ```
 
 2. Code, code, code...
