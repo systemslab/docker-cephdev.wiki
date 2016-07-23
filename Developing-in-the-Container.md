@@ -8,7 +8,8 @@ Use this guide if you want to continually re-compile Ceph.
     docker run -d -it \
       --name ceph-dev \
       -v `pwd`/mantle:/ceph\
-      cephbuilder/ceph:jewel /bin/bash
+      --entrypoint=/bin/bash \
+      cephbuilder/ceph:jewel
     docker exec -it ceph /bin/bash
     ```
 
