@@ -9,6 +9,10 @@ Use this guide if you want to continually re-compile Ceph.
       --name ceph-dev \
       -v `pwd`/mantle:/ceph \
       -v /dev:/dev \
+      -v /cephfs:/cephfs:shared \
+      -v /dev:/dev \
+      -v /run:/run \
+      -v /sys:/sys \
       --privileged \
       --entrypoint=/bin/bash \
       cephbuilder/ceph:jewel
