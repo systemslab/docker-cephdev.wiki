@@ -53,6 +53,22 @@ An in-house Docker image registry is faster than Dockerhub but it's much harder 
     docker push $REGISTRY_IP:5000/michaelsevilla/mantle:jewel
     ```
 
+    If you get an error:
+
+    ```bash
+    $ docker push $REGISTRY_IP:5000/michaelsevilla/mds-reqlatency
+    The push refers to a repository [192.168.140.2:5000/michaelsevilla/mds-reqlatency]
+    Get https://192.168.140.2:5000/v1/_ping: tls: oversized record received with length 20527
+    ```
+
+    You might have to instruct the daemon to use an insecure registry in `/etc/docker/daemon.json`:
+
+    ```vim
+    {
+        "insecure-registries": ["192.168.140.2:5000"]
+    }
+    ```
+
 4. Check out your image sitting in the registry:
 
     ```bash
